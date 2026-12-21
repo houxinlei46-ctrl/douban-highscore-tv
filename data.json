@@ -8,7 +8,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/QbYvoPpd/index.m3u8",
       "vod_content": "1994 / 美国 / 剧情 犯罪 / 弗兰克·德拉邦特 / 蒂姆·罗宾斯 摩根·弗里曼",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291546",
@@ -18,7 +19,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/xe737Oe7/index.m3u8",
       "vod_content": "1993 / 中国大陆 中国香港 / 剧情 爱情 同性 / 陈凯歌 / 张国荣 张丰毅",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1296141",
@@ -28,7 +30,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/QbYEVYAb/index.m3u8",
       "vod_content": "1957 / 美国 / 剧情 悬疑 惊悚 犯罪 / 比利·怀尔德 / 泰隆·鲍华 玛琳·黛德丽",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292722",
@@ -38,7 +41,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/lejpVXYb/index.m3u8",
       "vod_content": "1997 / 美国 / 剧情 爱情 灾难 / 詹姆斯·卡梅隆 / 莱昂纳多·迪卡普里奥 凯特·温斯莱特",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292720",
@@ -48,7 +52,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/vbmZwDnd/index.m3u8",
       "vod_content": "1994 / 美国 / 剧情 爱情 / 罗伯特·泽米吉斯 / 汤姆·汉克斯 罗宾·怀特",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292063",
@@ -58,7 +63,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "18894$https://1080p.huyall.com/play/vbmZ7kGd/index.m3u8",
       "vod_content": "1997 / 意大利 / 剧情 喜剧 爱情 战争 / 罗伯托·贝尼尼 / 罗伯托·贝尼尼 尼可莱塔·布拉斯基",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1295124",
@@ -68,17 +74,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/Le3jk4d6/index.m3u8",
       "vod_content": "1993 / 美国 / 剧情 历史 战争 / 史蒂文·斯皮尔伯格 / 连姆·尼森 本·金斯利",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1461403",
-      "vod_name": "茶馆",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1461403.jpg",
-      "vod_remarks": "豆瓣9.5 / 1982",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/bDkwJxya/index.m3u8",
-      "vod_content": "1982 / 中国大陆 / 剧情 历史 / 谢添 / 于是之 郑榕",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291561",
@@ -88,7 +85,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/0dNkOONe/index.m3u8",
       "vod_content": "2001 / 日本 / 剧情 动画 奇幻 / 宫崎骏 / 柊瑠美 入野自由",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1889243",
@@ -98,7 +96,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/7ax71ley/index.m3u8",
       "vod_content": "2014 / 美国 英国 加拿大 / 剧情 科幻 冒险 / 克里斯托弗·诺兰 / 马修·麦康纳 安妮·海瑟薇",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1295644",
@@ -108,7 +107,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/negMmKDb/index.m3u8",
       "vod_content": "1994 / 法国 美国 / 剧情 动作 犯罪 / 吕克·贝松 / 让·雷诺 娜塔莉·波特曼",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "3541415",
@@ -118,7 +118,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/7axzVPdy/index.m3u8",
       "vod_content": "2010 / 美国 英国 / 剧情 科幻 悬疑 冒险 / 克里斯托弗·诺兰 / 莱昂纳多·迪卡普里奥 约瑟夫·高登-莱维特",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292064",
@@ -128,7 +129,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/zbqxjnGa/index.m3u8",
       "vod_content": "1998 / 美国 / 剧情 科幻 / 彼得·威尔 / 金·凯瑞 劳拉·琳妮",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "3011091",
@@ -138,7 +140,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/PdRoqyVe/index.m3u8",
       "vod_content": "2009 / 美国 英国 / 剧情 / 拉斯·霍尔斯道姆 / 理查·基尔 莎拉·罗默尔",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1293182",
@@ -148,7 +151,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/zbq9Lybp/index.m3u8",
       "vod_content": "1957 / 美国 / 剧情 / 西德尼·吕美特 / 亨利·方达 马丁·鲍尔萨姆",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1418019",
@@ -158,7 +162,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/lej13pYd/index.m3u8",
       "vod_content": "1961 / 中国大陆 / 剧情 动画 奇幻 古装 / 万籁鸣 / 邱岳峰 富润生",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292001",
@@ -168,7 +173,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/PdR72VeG/index.m3u8",
       "vod_content": "1998 / 意大利 / 剧情 音乐 / 朱塞佩·托纳多雷 / 蒂姆·罗斯 普路特·泰勒·文斯",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "25662329",
@@ -178,7 +184,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "抢先版$https://1080p.huyall.com/play/bmZRW43d/index.m3u8",
       "vod_content": "2016 / 美国 / 喜剧 动画 冒险 / 拜伦·霍华德 瑞奇·摩尔 杰拉德·布什 / 金妮弗·古德温 杰森·贝特曼",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "2131459",
@@ -188,7 +195,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/qaQQXk9a/index.m3u8",
       "vod_content": "2008 / 美国 / 科幻 动画 冒险 / 安德鲁·斯坦顿 / 本·贝尔特 艾丽莎·奈特",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291549",
@@ -198,7 +206,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/xe7OZGe7/index.m3u8",
       "vod_content": "2004 / 法国 瑞士 德国 / 剧情 音乐 / 克里斯托夫·巴哈蒂 / 让-巴蒂斯特·莫尼耶 热拉尔·朱尼奥",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1307914",
@@ -206,9 +215,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1307914.jpg",
       "vod_remarks": "豆瓣9.3 / 2002",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "第1集$https://hd.kuktxu.com/play/b4x9427b/index.m3u8",
+      "vod_play_url": "第12集已完结$https://hd.kuktxu.com/play/epYz7mNa/index.m3u8",
       "vod_content": "2002 / 中国香港 / 剧情 惊悚 犯罪 / 刘伟强 麦兆辉 / 刘德华 梁朝伟",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "5912992",
@@ -218,7 +228,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/av22Ro5a/index.m3u8",
       "vod_content": "2011 / 韩国 / 剧情 / 黄东赫 / 孔刘 郑裕美",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "6786002",
@@ -228,7 +239,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "全集完结$https://1080p.huyall.com/play/e311QWrb/index.m3u8",
       "vod_content": "2011 / 法国 / 剧情 喜剧 / 奥利维埃·纳卡什 埃里克·托莱达诺 / 弗朗索瓦·克鲁塞 奥玛·希",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291841",
@@ -238,7 +250,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "全集完结$https://1080p.huyall.com/play/en5YoPYd/index.m3u8",
       "vod_content": "1972 / 美国 / 剧情 犯罪 / 弗朗西斯·福特·科波拉 / 马龙·白兰度 阿尔·帕西诺",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1293172",
@@ -248,7 +261,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "第1集$https://1080p.huyall.com/play/zbqZpk3d/index.m3u8",
       "vod_content": "1987 / 英国 意大利 中国大陆 法国 / 剧情 传记 历史 / 贝纳尔多·贝托鲁奇 / 尊龙 陈冲",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292365",
@@ -256,9 +270,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292365.jpg",
       "vod_remarks": "豆瓣9.3 / 1994",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/DdwWGqmd/index.m3u8",
+      "vod_play_url": "全集完结$https://1080p.huyall.com/play/bYEvwnKb/index.m3u8",
       "vod_content": "1994 / 中国大陆 中国香港 / 剧情 家庭 历史 / 张艺谋 / 葛优 巩俐",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291552",
@@ -268,7 +283,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/vbmOXgOe/index.m3u8",
       "vod_content": "2003 / 美国 新西兰 / 剧情 动作 奇幻 冒险 / 彼得·杰克逊 / 伊利亚·伍德 西恩·奥斯汀",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1300267",
@@ -276,9 +292,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1300267.jpg",
       "vod_remarks": "豆瓣9.3 / 1939",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "第1-20集$https://1080p.huyall.com/play/QbYA7P9b/index.m3u8",
+      "vod_play_url": "第61-82集完结$https://1080p.huyall.com/play/kazJ6j7a/index.m3u8",
       "vod_content": "1939 / 美国 / 剧情 爱情 历史 战争 / 维克多·弗莱明 乔治·库克 山姆·伍德 / 费雯·丽 克拉克·盖博",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "25958717",
@@ -288,7 +305,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/zbqlmkap/index.m3u8",
       "vod_content": "2015 / 德国 瑞士 / 剧情 家庭 冒险 / 阿兰·葛斯彭纳 / 阿努克·斯特芬 布鲁诺·冈茨",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "21937452",
@@ -298,7 +316,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/xe73DBje/index.m3u8",
       "vod_content": "2013 / 韩国 / 剧情 / 李濬益 / 薛景求 严志媛",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291858",
@@ -308,7 +327,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/xe76MAAd/index.m3u8",
       "vod_content": "2000 / 中国大陆 / 剧情 喜剧 / 姜文 / 姜文 香川照之",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1296736",
@@ -318,7 +338,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/6dBOvoe7/index.m3u8",
       "vod_content": "2002 / 英国 法国 波兰 德国 美国 / 剧情 音乐 传记 战争 / 罗曼·波兰斯基 / 阿德里安·布罗迪 托马斯·克莱舒曼",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1299131",
@@ -328,37 +349,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/Le3rgrd6/index.m3u8",
       "vod_content": "1974 / 美国 / 剧情 犯罪 / 弗朗西斯·福特·科波拉 / 阿尔·帕西诺 罗伯特·杜瓦尔",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "36445098",
-      "vod_name": "还有明天",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36445098.jpg",
-      "vod_remarks": "豆瓣9.3 / 2023",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/negOwVke/index.m3u8",
-      "vod_content": "2023 / 意大利 / 剧情 喜剧 历史 / 宝拉·柯特莱西 / 宝拉·柯特莱西 瓦莱里奥·马斯坦德雷亚",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1294371",
-      "vod_name": "摩登时代",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1294371.jpg",
-      "vod_remarks": "豆瓣9.3 / 1936",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/dBBg0lXd/index.m3u8",
-      "vod_content": "1936 / 美国 / 剧情 喜剧 爱情 / 查理·卓别林 / 查理·卓别林 宝莲·高黛",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "3442220",
-      "vod_name": "海豚湾",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/3442220.jpg",
-      "vod_remarks": "豆瓣9.3 / 2009",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/Xe0Kxl5d/index.m3u8",
-      "vod_content": "2009 / 美国 / 纪录片 / 路易·西霍尤斯 / 路易·西霍尤斯 瑞克·欧贝瑞",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "3793023",
@@ -368,7 +360,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/QbY89Waz/index.m3u8",
       "vod_content": "2009 / 印度 / 剧情 喜剧 爱情 歌舞 / 拉吉库马尔·希拉尼 / 阿米尔·汗 卡琳娜·卡普尔",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1292213",
@@ -378,7 +371,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/xe76Prd7/index.m3u8",
       "vod_content": "1995 / 中国香港 中国大陆 / 喜剧 爱情 奇幻 古装 / 刘镇伟 / 周星驰 吴孟达",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1295038",
@@ -388,7 +382,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/0dNYnKbL/index.m3u8",
       "vod_content": "2001 / 美国 英国 / 奇幻 冒险 / 克里斯·哥伦布 / 丹尼尔·雷德克里夫 艾玛·沃森",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291560",
@@ -398,7 +393,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/QdJP5vaO/index.m3u8",
       "vod_content": "1988 / 日本 / 动画 奇幻 冒险 / 宫崎骏 / 日高范子 坂本千夏",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1851857",
@@ -408,7 +404,8 @@
       "vod_play_from": "tpm3u8",
       "vod_play_url": "蝙蝠侠：黑暗骑士崛起$https://m1.taopianplay1.com:43333/c56b1bc09da3/HD/2023-12-27/1/7e4d1411e14f/192d91ee561d/playlist.m3u8",
       "vod_content": "2008 / 美国 英国 / 剧情 动作 科幻 惊悚 犯罪 / 克里斯托弗·诺兰 / 克里斯蒂安·贝尔 希斯·莱杰",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291583",
@@ -416,9 +413,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1291583.jpg",
       "vod_remarks": "豆瓣9.2 / 1986",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "第1集$https://1080p.huyall.com/play/1aMrx93b/index.m3u8",
+      "vod_play_url": "第9集完结$https://1080p.huyall.com/play/Xe0QLYVa/index.m3u8",
       "vod_content": "1986 / 日本 / 动画 奇幻 冒险 / 宫崎骏 / 田中真弓 横泽启子",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291548",
@@ -428,7 +426,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/negp3NZa/index.m3u8",
       "vod_content": "1989 / 美国 / 剧情 / 彼得·威尔 / 罗宾·威廉姆斯 罗伯特·肖恩·莱纳德",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291572",
@@ -438,7 +437,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/PdR680Od/index.m3u8",
       "vod_content": "2002 / 美国 新西兰 / 剧情 动作 奇幻 冒险 / 彼得·杰克逊 / 伊利亚·伍德 西恩·奥斯汀",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291828",
@@ -448,7 +448,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/zbqVm7dp/index.m3u8",
       "vod_content": "1988 / 意大利 法国 / 剧情 爱情 / 朱塞佩·托纳多雷 / 菲利普·努瓦雷 萨瓦特利·卡西欧",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291818",
@@ -458,47 +459,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/mep13Mra/index.m3u8",
       "vod_content": "1994 / 中国台湾 美国 / 剧情 家庭 / 李安 / 郎雄 杨贵媚",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "21937445",
-      "vod_name": "辩护人",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/21937445.jpg",
-      "vod_remarks": "豆瓣9.2 / 2013",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/negJPrdw/index.m3u8",
-      "vod_content": "2013 / 韩国 / 剧情 / 杨宇硕 / 宋康昊 金迎爱",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "3008247",
-      "vod_name": "穿条纹睡衣的男孩",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/3008247.jpg",
-      "vod_remarks": "豆瓣9.2 / 2008",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/xe7608d7/index.m3u8",
-      "vod_content": "2008 / 英国 美国 / 剧情 战争 / 马克·赫尔曼 / 阿萨·巴特菲尔德 维拉·法米加",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1303021",
-      "vod_name": "小鞋子",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1303021.jpg",
-      "vod_remarks": "豆瓣9.2 / 1997",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/negZvNGd/index.m3u8",
-      "vod_content": "1997 / 伊朗 / 剧情 家庭 儿童 / 马基德·马基迪 / 默罕默德·阿米尔·纳吉 阿米尔·法拉赫·哈什米安",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1428581",
-      "vod_name": "天书奇谭",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1428581.jpg",
-      "vod_remarks": "豆瓣9.2 / 1983",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/vbmOBPGe/index.m3u8",
-      "vod_content": "1983 / 中国大陆 / 动画 奇幻 / 王树忱 钱运达 / 丁建华 毕克",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "20495023",
@@ -508,7 +470,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/negLAjYa/index.m3u8",
       "vod_content": "2017 / 美国 / 喜剧 动画 音乐 奇幻 / 李·昂克里奇 阿德里安·莫利纳 / 安东尼·冈萨雷斯 盖尔·加西亚·贝纳尔",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1849031",
@@ -518,7 +481,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/negLYlaw/index.m3u8",
       "vod_content": "2006 / 美国 / 剧情 家庭 传记 / 加布里埃莱·穆奇诺 / 威尔·史密斯 贾登·史密斯",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "3319755",
@@ -528,7 +492,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "全集完结$https://1080p.huyall.com/play/av22GyMa/index.m3u8",
       "vod_content": "2010 / 美国 / 剧情 喜剧 爱情 / 罗伯·莱纳 / 玛德琳·卡罗尔 卡兰·麦克奥利菲",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "2129039",
@@ -538,7 +503,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/YaOKNLGa/index.m3u8",
       "vod_content": "2009 / 美国 / 剧情 喜剧 动画 冒险 / 彼特·道格特 鲍勃·彼德森 / 爱德华·阿斯纳 克里斯托弗·普卢默",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1308807",
@@ -548,7 +514,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/vbmwzKpe/index.m3u8",
       "vod_content": "2004 / 日本 / 爱情 动画 奇幻 冒险 / 宫崎骏 / 倍赏千惠子 木村拓哉",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1305487",
@@ -556,9 +523,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1305487.jpg",
       "vod_remarks": "豆瓣9.1 / 2002",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/rb2OAqjd/index.m3u8",
+      "vod_play_url": "全集完结$https://1080p.huyall.com/play/Rb4Nkn7e/index.m3u8",
       "vod_content": "2002 / 美国 加拿大 / 剧情 传记 犯罪 / 史蒂文·斯皮尔伯格 / 莱昂纳多·迪卡普里奥 汤姆·汉克斯",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1929463",
@@ -568,7 +536,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/6dBPMoa7/index.m3u8",
       "vod_content": "2012 / 美国 中国台湾 英国 加拿大 / 剧情 奇幻 冒险 / 李安 / 苏拉·沙玛 伊尔凡·可汗",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "30170448",
@@ -576,9 +545,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/30170448.jpg",
       "vod_remarks": "豆瓣9.1 / 2018",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "第1-20集$https://1080p.huyall.com/play/qaQ9gm9a/index.m3u8",
+      "vod_play_url": "第41-62集完结$https://1080p.huyall.com/play/YerAV5pd/index.m3u8",
       "vod_content": "2018 / 黎巴嫩 美国 法国 塞浦路斯 卡塔尔 英国 / 剧情 / 娜丁·拉巴基 / 赞恩·阿尔·拉菲亚 约丹诺斯·希费罗",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1298624",
@@ -586,9 +556,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1298624.jpg",
       "vod_remarks": "豆瓣9.1 / 1992",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "第1-20集$https://1080p.huyall.com/play/1aK3RD8a/index.m3u8",
+      "vod_play_url": "第41-58集完结$https://1080p.huyall.com/play/rb2KEZAd/index.m3u8",
       "vod_content": "1992 / 美国 / 剧情 / 马丁·布莱斯特 / 阿尔·帕西诺 克里斯·奥唐纳",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291843",
@@ -598,7 +569,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片(上)$https://1080p.huyall.com/play/PdyNqNwe/index.m3u8",
       "vod_content": "1999 / 美国 / 动作 科幻 / 莉莉·沃卓斯基 拉娜·沃卓斯基 / 基努·里维斯 劳伦斯·菲什伯恩",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1291571",
@@ -608,7 +580,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/Le3QJGMb/index.m3u8",
       "vod_content": "2001 / 新西兰 美国 英国 / 剧情 动作 奇幻 冒险 / 彼得·杰克逊 / 伊利亚·伍德 西恩·奥斯汀",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1293839",
@@ -618,7 +591,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/vbmkA3eY/index.m3u8",
       "vod_content": "1953 / 美国 / 剧情 喜剧 爱情 / 威廉·惠勒 / 奥黛丽·赫本 格利高里·派克",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1301753",
@@ -628,107 +602,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/0dNL468a/index.m3u8",
       "vod_content": "1994 / 美国 / 动画 歌舞 冒险 / 罗杰·阿勒斯 罗伯·明可夫 / 乔纳森·泰勒·托马斯 马修·布罗德里克",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1306029",
-      "vod_name": "美丽心灵",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1306029.jpg",
-      "vod_remarks": "豆瓣9.1 / 2001",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/negKpGew/index.m3u8",
-      "vod_content": "2001 / 美国 / 剧情 传记 / 朗·霍华德 / 罗素·克劳 艾德·哈里斯",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1293350",
-      "vod_name": "两杆大烟枪",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1293350.jpg",
-      "vod_remarks": "豆瓣9.1 / 1998",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7ax2wEdy/index.m3u8",
-      "vod_content": "1998 / 英国 / 剧情 喜剧 犯罪 / 盖·里奇 / 杰森·弗莱明 德克斯特·弗莱彻",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1294408",
-      "vod_name": "音乐之声",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1294408.jpg",
-      "vod_remarks": "豆瓣9.1 / 1965",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/0dN7z6eL/index.m3u8",
-      "vod_content": "1965 / 美国 / 剧情 爱情 歌舞 传记 / 罗伯特·怀斯 / 朱莉·安德鲁斯 克里斯托弗·普卢默",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1900841",
-      "vod_name": "窃听风暴",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1900841.jpg",
-      "vod_remarks": "豆瓣9.1 / 2006",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/0dNLo6aL/index.m3u8",
-      "vod_content": "2006 / 德国 / 剧情 悬疑 / 弗洛里安·亨克尔·冯·多纳斯马尔克 / 乌尔里希·穆埃 马蒂娜·格德克",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292849",
-      "vod_name": "拯救大兵瑞恩",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292849.jpg",
-      "vod_remarks": "豆瓣9.1 / 1998",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/QbYQjObz/index.m3u8",
-      "vod_content": "1998 / 美国 / 剧情 战争 / 史蒂文·斯皮尔伯格 / 汤姆·汉克斯 汤姆·塞兹摩尔",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292224",
-      "vod_name": "飞越疯人院",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292224.jpg",
-      "vod_remarks": "豆瓣9.1 / 1975",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/e9rDzWxa/index.m3u8",
-      "vod_content": "1975 / 美国 / 剧情 / 米洛斯·福尔曼 / 杰克·尼科尔森 路易丝·弗莱彻",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292434",
-      "vod_name": "一一",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292434.jpg",
-      "vod_remarks": "豆瓣9.1 / 2000",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/0dN9J4Lb/index.m3u8",
-      "vod_content": "2000 / 中国台湾 日本 / 剧情 爱情 家庭 / 杨德昌 / 吴念真 李凯莉",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292262",
-      "vod_name": "美国往事",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292262.jpg",
-      "vod_remarks": "豆瓣9.1 / 1984",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7axw0Bey/index.m3u8",
-      "vod_content": "1984 / 美国 意大利 / 剧情 犯罪 / 赛尔乔·莱昂内 / 罗伯特·德尼罗 詹姆斯·伍兹",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "6985810",
-      "vod_name": "狩猎",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/6985810.jpg",
-      "vod_remarks": "豆瓣9.1 / 2012",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/e31ykJrb/index.m3u8",
-      "vod_content": "2012 / 丹麦 瑞典 / 剧情 / 托马斯·温特伯格 / 麦斯·米科尔森 托玛斯·博·拉森",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1395091",
-      "vod_name": "未麻的部屋",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1395091.jpg",
-      "vod_remarks": "豆瓣9.1 / 1997",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/QeZ1Jg2d/index.m3u8",
-      "vod_content": "1997 / 日本 / 剧情 动画 悬疑 惊悚 犯罪 / 今敏 / 岩男润子 松本梨香",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "26752088",
@@ -736,9 +611,10 @@
       "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/26752088.jpg",
       "vod_remarks": "豆瓣9.0 / 2018",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "第1-20集$https://1080p.huyall.com/play/nelZ9VMb/index.m3u8",
+      "vod_play_url": "第21-32集完结$https://1080p.huyall.com/play/5eVwVZoa/index.m3u8",
       "vod_content": "2018 / 中国大陆 / 剧情 喜剧 / 文牧野 / 徐峥 王传君",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "3742360",
@@ -748,7 +624,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/xe73oPOe/index.m3u8",
       "vod_content": "2010 / 中国大陆 中国香港 / 剧情 喜剧 动作 西部 / 姜文 / 姜文 葛优",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "26387939",
@@ -758,7 +635,8 @@
       "vod_play_from": "tpm3u8",
       "vod_play_url": "摔跤吧！爸爸 2016$https://m1.taopianplay1.com:43333/c56b1bc09da3/HD/2023-12-12/1/8ec520f96a7b/a10f5f5cc970/playlist.m3u8",
       "vod_content": "2016 / 印度 / 剧情 家庭 传记 运动 / 涅提·蒂瓦里 / 阿米尔·汗 法缇玛·萨那·纱卡",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "1299398",
@@ -768,87 +646,8 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/neg5l3bw/index.m3u8",
       "vod_content": "1995 / 中国香港 中国大陆 / 喜剧 爱情 奇幻 古装 / 刘镇伟 / 周星驰 吴孟达",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1485260",
-      "vod_name": "本杰明·巴顿奇事",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1485260.jpg",
-      "vod_remarks": "豆瓣9.0 / 2008",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/vbmZV3dY/index.m3u8",
-      "vod_content": "2008 / 美国 / 剧情 爱情 奇幻 / 大卫·芬奇 / 布拉德·皮特 凯特·布兰切特",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292000",
-      "vod_name": "搏击俱乐部",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292000.jpg",
-      "vod_remarks": "豆瓣9.0 / 1999",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/Le38o9a6/index.m3u8",
-      "vod_content": "1999 / 美国 / 剧情 动作 悬疑 惊悚 / 大卫·芬奇 / 爱德华·诺顿 布拉德·皮特",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "3011235",
-      "vod_name": "哈利·波特与死亡圣器(下)",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/3011235.jpg",
-      "vod_remarks": "豆瓣9.0 / 2011",
-      "vod_play_from": "dytt",
-      "vod_play_url": "HD国语$https://vip.dytt-live.com/share/b865367fc4c0845c0682bd466e6ebf4c",
-      "vod_content": "2011 / 美国 英国 / 奇幻 冒险 / 大卫·叶茨 / 丹尼尔·雷德克里夫 艾玛·沃森",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1291544",
-      "vod_name": "哈利·波特与阿兹卡班的囚徒",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1291544.jpg",
-      "vod_remarks": "豆瓣9.0 / 2004",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/PdRj7YdG/index.m3u8",
-      "vod_content": "2004 / 英国 美国 / 奇幻 冒险 / 阿方索·卡隆 / 丹尼尔·雷德克里夫 艾玛·沃森",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292656",
-      "vod_name": "心灵捕手",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292656.jpg",
-      "vod_remarks": "豆瓣9.0 / 1997",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/zbqMRDbp/index.m3u8",
-      "vod_content": "1997 / 美国 / 剧情 / 格斯·范·桑特 / 马特·达蒙 罗宾·威廉姆斯",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "5322596",
-      "vod_name": "超脱",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/5322596.jpg",
-      "vod_remarks": "豆瓣9.0 / 2011",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/PdRBYzdG/index.m3u8",
-      "vod_content": "2011 / 美国 / 剧情 / 托尼·凯耶 / 阿德里安·布罗迪 马西娅·盖伊·哈登",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292679",
-      "vod_name": "春光乍泄",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292679.jpg",
-      "vod_remarks": "豆瓣9.0 / 1997",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/mep1J6ya/index.m3u8",
-      "vod_content": "1997 / 中国香港 日本 韩国 / 剧情 爱情 同性 / 王家卫 / 张国荣 梁朝伟",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1865703",
-      "vod_name": "红辣椒",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1865703.jpg",
-      "vod_remarks": "豆瓣9.0 / 2006",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/azppYnyd/index.m3u8",
-      "vod_content": "2006 / 日本 / 科幻 动画 悬疑 惊悚 / 今敏 / 林原惠美 江守彻",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
       "vod_id": "27060077",
@@ -858,347 +657,668 @@
       "vod_play_from": "hym3u8",
       "vod_play_url": "正片$https://1080p.huyall.com/play/zbqWXpep/index.m3u8",
       "vod_content": "2018 / 美国 中国大陆 / 剧情 喜剧 音乐 传记 / 彼得·法雷里 / 维果·莫腾森 马赫沙拉·阿里",
-      "type_name": "高分电影"
+      "type_name": "🏆 经典高分",
+      "class_id": "classic"
     },
     {
-      "vod_id": "1291543",
-      "vod_name": "功夫",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1291543.jpg",
-      "vod_remarks": "豆瓣8.9 / 2004",
+      "vod_id": "36011202",
+      "vod_name": "复仇者联盟5",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36011202.jpg",
+      "vod_remarks": "豆瓣5.7 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "高清版\t$https://1080p.huyall.com/play/aKrQAlRe/index.m3u8",
-      "vod_content": "2004 / 中国大陆 中国香港 / 喜剧 动作 犯罪 奇幻 / 周星驰 / 周星驰 元秋",
-      "type_name": "高分电影"
+      "vod_play_url": "抢先版$https://1080p.huyall.com/play/aAD96kBe/index.m3u8",
+      "vod_content": "2026 / 美国 / 动作 科幻 冒险 / 安东尼·罗素 乔·罗素 / 小罗伯特·唐尼 克里斯·埃文斯",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1292220",
-      "vod_name": "情书",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292220.jpg",
-      "vod_remarks": "豆瓣8.9 / 1995",
+      "vod_id": "36787273",
+      "vod_name": "沙丘3",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36787273.jpg",
+      "vod_remarks": "豆瓣待评 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/b689Vkze/index.m3u8",
-      "vod_content": "1995 / 日本 / 剧情 爱情 / 岩井俊二 / 中山美穗 丰川悦司",
-      "type_name": "高分电影"
+      "vod_play_url": "抢先版$https://1080p.huyall.com/play/en5NOM4d/index.m3u8",
+      "vod_content": "2026 / 美国 / 剧情 动作 科幻 冒险 / 丹尼斯·维伦纽瓦 / 提莫西·查拉梅 赞达亚",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1292402",
-      "vod_name": "西西里的美丽传说",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292402.jpg",
-      "vod_remarks": "豆瓣8.9 / 2000",
+      "vod_id": "36778103",
+      "vod_name": "悲惨世界",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36778103.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/9aA0xrpe/index.m3u8",
-      "vod_content": "2000 / 意大利 美国 / 剧情 情色 战争 / 朱塞佩·托纳多雷 / 莫妮卡·贝鲁奇 朱塞佩·苏尔法罗",
-      "type_name": "高分电影"
+      "vod_play_url": "抢先版$https://1080p.huyall.com/play/aM85Jz5e/index.m3u8",
+      "vod_content": "2026 / 法国 / 剧情 历史 / 弗雷德·卡瓦耶 / 文森特·林顿 塔哈·拉希姆",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1293544",
-      "vod_name": "沉默的羔羊",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1293544.jpg",
-      "vod_remarks": "豆瓣8.9 / 1991",
+      "vod_id": "37854570",
+      "vod_name": "以他人之名",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37854570.jpg",
+      "vod_remarks": "豆瓣8.5 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7axv6Edy/index.m3u8",
-      "vod_content": "1991 / 美国 / 剧情 惊悚 犯罪 / 乔纳森·戴米 / 朱迪·福斯特 安东尼·霍普金斯",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/dL9AXLWe/index.m3u8",
+      "vod_content": "2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1292343",
-      "vod_name": "蝴蝶效应",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292343.jpg",
-      "vod_remarks": "豆瓣8.9 / 2004",
+      "vod_id": "37154591",
+      "vod_name": "泥面人",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37154591.jpg",
+      "vod_remarks": "豆瓣7.5 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/xe7Jyjd7/index.m3u8",
-      "vod_content": "2004 / 美国 加拿大 / 剧情 科幻 悬疑 惊悚 / 埃里克·布雷斯 J·麦基·格鲁伯 / 阿什顿·库彻 梅洛拉·沃尔特斯",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/egJ7zk3d/index.m3u8",
+      "vod_content": "2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "11525673",
-      "vod_name": "布达佩斯大饭店",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/11525673.jpg",
-      "vod_remarks": "豆瓣8.9 / 2014",
+      "vod_id": "36963105",
+      "vod_name": "目击者约瑟芬",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36963105.jpg",
+      "vod_remarks": "豆瓣8.3 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/vbmwrreY/index.m3u8",
-      "vod_content": "2014 / 美国 德国 英国 / 剧情 喜剧 冒险 / 韦斯·安德森 / 拉尔夫·费因斯 托尼·雷沃罗利",
-      "type_name": "高分电影"
+      "vod_play_url": "抢先版$https://1080p.huyall.com/play/egJ7m4jd/index.m3u8",
+      "vod_content": "2026 / 美国 / 剧情 惊悚 犯罪 / 贝丝·德阿拉霍 / 梅森·里夫斯 查宁·塔图姆",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "2334904",
-      "vod_name": "禁闭岛",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/2334904.jpg",
-      "vod_remarks": "豆瓣8.9 / 2010",
+      "vod_id": "36011203",
+      "vod_name": "复仇者联盟6",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36011203.jpg",
+      "vod_remarks": "豆瓣待评 / 2027",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣待评$",
+      "vod_content": "2027 / 美国 / 动作 科幻 冒险 / 安东尼·罗素 乔·罗素 / 小罗伯特·唐尼 克里斯·埃文斯",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
+    },
+    {
+      "vod_id": "26100958",
+      "vod_name": "复仇者联盟4：终局之战",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/26100958.jpg",
+      "vod_remarks": "豆瓣8.5 / 2019",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/vbm03naY/index.m3u8",
-      "vod_content": "2010 / 美国 / 剧情 悬疑 惊悚 / 马丁·斯科塞斯 / 莱昂纳多·迪卡普里奥 马克·鲁法洛",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/QbYv4ndz/index.m3u8",
+      "vod_content": "2019 / 美国 / 剧情 动作 科幻 奇幻 冒险 / 安东尼·罗素 乔·罗素 / 小罗伯特·唐尼 克里斯·埃文斯",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1780330",
-      "vod_name": "致命魔术",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1780330.jpg",
-      "vod_remarks": "豆瓣8.9 / 2006",
+      "vod_id": "36847425",
+      "vod_name": "可能的爱",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36847425.jpg",
+      "vod_remarks": "豆瓣8.6 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/negQwGbw/index.m3u8",
-      "vod_content": "2006 / 英国 美国 / 剧情 科幻 悬疑 惊悚 / 克里斯托弗·诺兰 / 休·杰克曼 克里斯蒂安·贝尔",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/elYvJ9ra/index.m3u8",
+      "vod_content": "2026 / 韩国 / 剧情 爱情 / 李沧东 / 全度妍 薛景求",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1291832",
-      "vod_name": "低俗小说",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1291832.jpg",
-      "vod_remarks": "豆瓣8.9 / 1994",
+      "vod_id": "35811064",
+      "vod_name": "欢迎来龙餐馆",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/35811064.jpg",
+      "vod_remarks": "豆瓣8.7 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/PdRx8YaG/index.m3u8",
-      "vod_content": "1994 / 美国 / 剧情 喜剧 犯罪 / 昆汀·塔伦蒂诺 / 约翰·特拉沃尔塔 乌玛·瑟曼",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/bkR6N76a/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 战争 / 文牧野 / 沈腾 蒋奇明",
+      "type_name": "🔥 院线新片",
+      "class_id": "new"
     },
     {
-      "vod_id": "1296996",
-      "vod_name": "哈利·波特与密室",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1296996.jpg",
-      "vod_remarks": "豆瓣8.9 / 2002",
+      "vod_id": "37854570",
+      "vod_name": "以他人之名",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37854570.jpg",
+      "vod_remarks": "豆瓣8.5 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/dPNjyL6a/index.m3u8",
-      "vod_content": "2002 / 英国 美国 / 奇幻 冒险 / 克里斯·哥伦布 / 丹尼尔·雷德克里夫 艾玛·沃森",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/dL9AXLWe/index.m3u8",
+      "vod_content": "2026 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 爱德华·费尔南德斯 马里奥·卡萨斯",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
     },
     {
-      "vod_id": "1297192",
-      "vod_name": "致命ID",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1297192.jpg",
-      "vod_remarks": "豆瓣8.9 / 2003",
+      "vod_id": "38643086",
+      "vod_name": "一切如你所见",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38643086.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
+      "vod_play_from": "dytt",
+      "vod_play_url": "HD中字$https://play.dyttzyv.com/share/825e73148220c082b4f528262f5dc5e2",
+      "vod_content": "2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
+    },
+    {
+      "vod_id": "37199698",
+      "vod_name": "古宅老友记：巴顿庄园鬼上身",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37199698.jpg",
+      "vod_remarks": "豆瓣8.5 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/Le3KZOe6/index.m3u8",
-      "vod_content": "2003 / 美国 / 剧情 悬疑 惊悚 / 詹姆斯·曼高德 / 约翰·库萨克 雷·利奥塔",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/bW6WlgEa/index.m3u8",
+      "vod_content": "2026 / 英国 / 喜剧 奇幻 / 西蒙·海琳德 / 夏洛特·里奇 基尔·史密斯·拜诺",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
     },
     {
-      "vod_id": "1300299",
-      "vod_name": "杀人回忆",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1300299.jpg",
-      "vod_remarks": "豆瓣8.9 / 2003",
+      "vod_id": "37168181",
+      "vod_name": "峡湾",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37168181.jpg",
+      "vod_remarks": "豆瓣8.0 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7axknl3e/index.m3u8",
-      "vod_content": "2003 / 韩国 / 剧情 动作 悬疑 惊悚 犯罪 / 奉俊昊 / 宋康昊 金相庆",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/aKrA9Yxe/index.m3u8",
+      "vod_content": "2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
     },
     {
-      "vod_id": "1298070",
-      "vod_name": "加勒比海盗",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1298070.jpg",
-      "vod_remarks": "豆瓣8.9 / 2003",
+      "vod_id": "38617828",
+      "vod_name": "附带伤亡",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38617828.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/6dBrE2d7/index.m3u8",
-      "vod_content": "2003 / 美国 / 动作 奇幻 冒险 / 戈尔·维宾斯基 / 约翰尼·德普 杰弗里·拉什",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/e5yA6YAe/index.m3u8",
+      "vod_content": "2026 / 英国 美国 / 纪录片 / 尤瓦尔·亚伯拉罕 拉谢尔·瑟尔 / 尤瓦尔·亚伯拉罕",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
     },
     {
-      "vod_id": "1297359",
-      "vod_name": "幽灵公主",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1297359.jpg",
-      "vod_remarks": "豆瓣8.9 / 1997",
+      "vod_id": "37154591",
+      "vod_name": "泥面人",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37154591.jpg",
+      "vod_remarks": "豆瓣7.5 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/zbqwDrep/index.m3u8",
-      "vod_content": "1997 / 日本 / 动画 奇幻 冒险 / 宫崎骏 / 松田洋治 石田百合子",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/egJ7zk3d/index.m3u8",
+      "vod_content": "2026 / 美国 / 科幻 惊悚 恐怖 犯罪 / 詹姆斯·瓦特金斯 / 汤姆·里斯·哈里斯 娜奥米·阿基",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
     },
     {
-      "vod_id": "1305164",
-      "vod_name": "甜蜜蜜",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1305164.jpg",
-      "vod_remarks": "豆瓣8.9 / 1996",
+      "vod_id": "37296217",
+      "vod_name": "错觉而已",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37296217.jpg",
+      "vod_remarks": "豆瓣7.8 / 2026",
+      "vod_play_from": "dytt",
+      "vod_play_url": "HD中字$https://play.dyttzyv.com/share/b143c1f849e00e6b3ff420c16d11ec1b",
+      "vod_content": "2026 / 法国 / 剧情 喜剧 / 埃里克·托莱达诺 奥利维埃·纳卡什 / 西蒙·鲍伯利 路易·加瑞尔",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
+    },
+    {
+      "vod_id": "37487816",
+      "vod_name": "故土",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37487816.jpg",
+      "vod_remarks": "豆瓣7.6 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "全集完结$https://1080p.huyall.com/play/epYw3pVa/index.m3u8",
-      "vod_content": "1996 / 中国香港 / 剧情 爱情 / 陈可辛 / 黎明 张曼玉",
-      "type_name": "高分电影"
+      "vod_play_url": "正片$https://1080p.huyall.com/play/e31YD9Qb/index.m3u8",
+      "vod_content": "2026 / 波兰 德国 意大利 法国 / 剧情 传记 / 帕维乌·帕夫利科夫斯基 / 桑德拉·惠勒 汉斯·齐施勒",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
     },
     {
-      "vod_id": "3395373",
-      "vod_name": "蝙蝠侠：黑暗骑士崛起",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/3395373.jpg",
-      "vod_remarks": "豆瓣8.9 / 2012",
+      "vod_id": "36618556",
+      "vod_name": "编个丈夫",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36618556.jpg",
+      "vod_remarks": "豆瓣7.4 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "正片$https://1080p.huyall.com/play/dL9AwYXe/index.m3u8",
+      "vod_content": "2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
+    },
+    {
+      "vod_id": "36885904",
+      "vod_name": "我演洛奇",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36885904.jpg",
+      "vod_remarks": "豆瓣7.8 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "抢先版$https://1080p.huyall.com/play/dyP6yYVb/index.m3u8",
+      "vod_content": "2026 / 美国 / 剧情 传记 / 彼得·法雷里 / 安东尼·伊波利托 安娜索菲亚·罗伯",
+      "type_name": "⭐ 一周口碑",
+      "class_id": "weekly"
+    },
+    {
+      "vod_id": "36155236",
+      "vod_name": "伟大的长征",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36155236.jpg",
+      "vod_remarks": "豆瓣8.8 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第60集已完结$https://1080p.huyall.com/play/eVOJ7k1a/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 历史 战争 / 张永新 / 于和伟 曹磊",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36675942",
+      "vod_name": "小城良方",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36675942.jpg",
+      "vod_remarks": "豆瓣8.1 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第29集已完结$https://1080p.huyall.com/play/dwpE3Rwe/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 / 张晓波 / 肖战 倪大红",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37000930",
+      "vod_name": "谷雨街后巷",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37000930.jpg",
+      "vod_remarks": "豆瓣9.0 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第05集已完结$https://1080p.huyall.com/play/e31yBrnb/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 动画 奇幻 / 刘一帆 / 王清曜 叶知秋",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36689621",
+      "vod_name": "今天是太阳雨",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36689621.jpg",
+      "vod_remarks": "豆瓣7.9 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第24集已完结$https://1080p.huyall.com/play/eZ6ZwQ5e/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 爱情 / 猫的树 / 杨超越 董思成",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "39029178",
+      "vod_name": "一昭成名",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/39029178.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣8.4$",
+      "vod_content": "2026 / 中国大陆 / 剧情",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37296949",
+      "vod_name": "蒸蒸日上",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37296949.jpg",
+      "vod_remarks": "豆瓣7.9 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第22集已完结$https://1080p.huyall.com/play/aADQ9j7e/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 喜剧 / 姚婷婷 / 王皓 高叶",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "39004016",
+      "vod_name": "nova：新星",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/39004016.jpg",
+      "vod_remarks": "豆瓣8.3 / 2026",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣8.3$",
+      "vod_content": "2026 / 中国大陆 / 短片",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36217872",
+      "vod_name": "我们的蓝调时光",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36217872.jpg",
+      "vod_remarks": "豆瓣7.5 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第15集完结$https://1080p.huyall.com/play/axkoX9re/index.m3u8",
+      "vod_content": "2026 / 中国台湾 / 剧情 / 林子平 / 周渝民 张钧甯",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "38903411",
+      "vod_name": "持械入宋：第一季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38903411.jpg",
+      "vod_remarks": "豆瓣8.2 / 2026",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣8.2$",
+      "vod_content": "2026 / 中国大陆 / 短片",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36618936",
+      "vod_name": "无声的回响",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36618936.jpg",
+      "vod_remarks": "豆瓣7.1 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第14集已完结$https://1080p.huyall.com/play/bkR6xKxa/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 剧情 犯罪 / 牛超 李亚东 / 罗晋 王锵",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "34607563",
+      "vod_name": "第二个信号",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/34607563.jpg",
+      "vod_remarks": "豆瓣9.2 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1集$https://1080p.huyall.com/play/e1wVK5mb/index.m3u8",
+      "vod_content": "2026 / 韩国 / 剧情 悬疑 犯罪 / 安泰镇 / 李帝勋 金惠秀",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36924132",
+      "vod_name": "梦响年代",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36924132.jpg",
+      "vod_remarks": "豆瓣9.0 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1集$https://1080p.huyall.com/play/azpq2KZd/index.m3u8",
+      "vod_content": "2026 / 韩国 / 剧情 爱情 历史 / 李允正 / 宋慧乔 孔刘",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "38422419",
+      "vod_name": "扯淡电影史",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38422419.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第3期已完结$https://1080p.huyall.com/play/aKrAAq8e/index.m3u8",
+      "vod_content": "2026 / 英国 / 纪录片 真人秀 / 阿尔·坎贝尔 / 戴安·摩根 迈克尔·贝",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36283032",
+      "vod_name": "蓝色星球 第三季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36283032.jpg",
+      "vod_remarks": "豆瓣9.5 / 2026",
+      "vod_play_from": "bfzym3u8",
+      "vod_play_url": "第1集$https://v.fengbao14.com/video/lansexingqiudisanji/353516153ab3/index.m3u8",
+      "vod_content": "2026 / 英国 / 纪录片 / Yoland Bosiger Sarah Conner Joanna Haley / 大卫·爱登堡",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37809855",
+      "vod_name": "伦敦只有谋杀",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37809855.jpg",
+      "vod_remarks": "豆瓣8.1 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1集$https://1080p.huyall.com/play/eERKYx0a/index.m3u8",
+      "vod_content": "2026 / 美国 / 剧情 喜剧 悬疑 犯罪 / 史蒂夫·马丁 马丁·肖特",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37806882",
+      "vod_name": "我的有罪之人",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37806882.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第12集完结$https://1080p.huyall.com/play/dL9AGqAe/index.m3u8",
+      "vod_content": "2026 / 韩国 / 剧情 喜剧 爱情 / 朴丹熙 / 任时完 薛仁雅",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "36137784",
+      "vod_name": "幻视任务",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36137784.jpg",
+      "vod_remarks": "豆瓣8.5 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1集$https://1080p.huyall.com/play/aQWNkRLd/index.m3u8",
+      "vod_content": "2026 / 美国 英国 / 剧情 动作 科幻 冒险 / 克里斯托弗·J·伯恩 甘加·蒙泰罗 文森佐·纳塔利 特里·马塔拉斯 / 保罗·贝坦尼 詹姆斯·斯派德",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37069670",
+      "vod_name": "百日谎言",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37069670.jpg",
+      "vod_remarks": "豆瓣8.0 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第16集完结$https://1080p.huyall.com/play/bW6WE9na/index.m3u8",
+      "vod_content": "2026 / 韩国 / 剧情 动作 悬疑 / 刘仁植 / 金裕贞 朴珍荣",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37017952",
+      "vod_name": "库比蒂诺 第一季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37017952.jpg",
+      "vod_remarks": "豆瓣8.6 / 2026",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣8.6$",
+      "vod_content": "2026 / 美国 / 剧情 / 罗伯特·金 萨姆·霍夫曼 / 麦克·柯尔特 瑞秋·凯勒",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "30145677",
+      "vod_name": "青春共体 第一季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/30145677.jpg",
+      "vod_remarks": "豆瓣7.5 / 2026",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣7.5$",
+      "vod_content": "2026 / 美国 / 剧情 惊悚 / 奎恩·谢法德 / 克里斯蒂娜·博吉克 吉娜·梅萨罗斯",
+      "type_name": "📺 高分剧集",
+      "class_id": "tv"
+    },
+    {
+      "vod_id": "37100984",
+      "vod_name": "后会友期",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37100984.jpg",
+      "vod_remarks": "豆瓣8.4 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "抢鲜版$https://1080p.huyall.com/play/elYvAKla/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 真人秀 / 赵文海 / 李维嘉 张泉灵",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "37816990",
+      "vod_name": "现在就出发 第四季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37816990.jpg",
+      "vod_remarks": "豆瓣8.0 / 2026",
+      "vod_play_from": "bfzym3u8",
+      "vod_play_url": "20260905回顾特辑$https://v.fengbao14.com/video/xianzaijiuchufadisiji/f4e2fb6ce2ef/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 真人秀 / 王海龙 / 沈腾 白敬亭",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "37407388",
+      "vod_name": "现在就出发 第三季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37407388.jpg",
+      "vod_remarks": "豆瓣8.2 / 2025",
       "vod_play_from": "tpm3u8",
-      "vod_play_url": "蝙蝠侠：黑暗骑士崛起$https://m1.taopianplay1.com:43333/c56b1bc09da3/HD/2023-12-27/1/7e4d1411e14f/192d91ee561d/playlist.m3u8",
-      "vod_content": "2012 / 美国 英国 / 剧情 动作 科幻 惊悚 犯罪 / 克里斯托弗·诺兰 / 克里斯蒂安·贝尔 汤姆·哈迪",
-      "type_name": "高分电影"
+      "vod_play_url": "第20251025期$https://sd8.taopianplay1.com:43333/c56b1bc09da3/HD/2025-11-01/24/04ba00463d2a/6c9697adc4e2/playlist.m3u8",
+      "vod_content": "2025 / 中国大陆 / 真人秀 / 王海龙 / 沈腾 白敬亭",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
     },
     {
-      "vod_id": "1297630",
-      "vod_name": "第六感",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1297630.jpg",
-      "vod_remarks": "豆瓣8.9 / 1999",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "第1集$https://1080p.huyall.com/play/9b6Q73Na/index.m3u8",
-      "vod_content": "1999 / 美国 / 剧情 悬疑 惊悚 / M·奈特·沙马兰 / 布鲁斯·威利斯 海利·乔·奥斯蒙",
-      "type_name": "高分电影"
+      "vod_id": "37407703",
+      "vod_name": "豫见她们",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37407703.jpg",
+      "vod_remarks": "豆瓣9.5 / 2025",
+      "vod_play_from": "bfzym3u8",
+      "vod_play_url": "20250729$https://v.fengbao8.com/video/yujiantamen/20250729/index.m3u8",
+      "vod_content": "2025 / 中国大陆 / 脱口秀 / 赵珺 / 陈鲁豫 步惊云",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
     },
     {
-      "vod_id": "10533913",
-      "vod_name": "头脑特工队",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/10533913.jpg",
-      "vod_remarks": "豆瓣8.9 / 2015",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/Xe060myb/index.m3u8",
-      "vod_content": "2015 / 美国 / 喜剧 动画 冒险 / 彼特·道格特 罗纳尔多·德尔·卡门 / 艾米·波勒 菲利丝·史密斯",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "10777687",
-      "vod_name": "7号房的礼物",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/10777687.jpg",
-      "vod_remarks": "豆瓣8.9 / 2013",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/xe7381e7/index.m3u8",
-      "vod_content": "2013 / 韩国 / 剧情 喜剧 家庭 / 李焕京 / 柳承龙 朴信惠",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1291990",
-      "vod_name": "爱在日落黄昏时",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1291990.jpg",
-      "vod_remarks": "豆瓣8.9 / 2004",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/QdJAoPbO/index.m3u8",
-      "vod_content": "2004 / 美国 法国 / 剧情 爱情 / 理查德·林克莱特 / 伊桑·霍克 朱莉·德尔佩",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "4202302",
-      "vod_name": "借东西的小人阿莉埃蒂",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/4202302.jpg",
-      "vod_remarks": "豆瓣8.9 / 2010",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7ax1KBby/index.m3u8",
-      "vod_content": "2010 / 日本 / 动画 奇幻 冒险 / 米林宏昌 / 志田未来 神木隆之介",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1293359",
-      "vod_name": "菊次郎的夏天",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1293359.jpg",
-      "vod_remarks": "豆瓣8.9 / 1999",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/negjnjdw/index.m3u8",
-      "vod_content": "1999 / 日本 / 剧情 喜剧 / 北野武 / 北野武 关口雄介",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1652587",
-      "vod_name": "阿凡达",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1652587.jpg",
-      "vod_remarks": "豆瓣8.8 / 2009",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/DbDpmY6b/index.m3u8",
-      "vod_content": "2009 / 美国 / 动作 科幻 冒险 / 詹姆斯·卡梅隆 / 萨姆·沃辛顿 佐伊·索尔达娜",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "26580232",
-      "vod_name": "看不见的客人",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/26580232.jpg",
-      "vod_remarks": "豆瓣8.8 / 2016",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/QdJwk2eO/index.m3u8",
-      "vod_content": "2016 / 西班牙 / 剧情 悬疑 惊悚 犯罪 / 奥里奥尔·保罗 / 马里奥·卡萨斯 阿娜·瓦格纳",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1302425",
-      "vod_name": "喜剧之王",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1302425.jpg",
-      "vod_remarks": "豆瓣8.8 / 1999",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7axkGEre/index.m3u8",
-      "vod_content": "1999 / 中国香港 / 剧情 喜剧 爱情 / 周星驰 李力持 / 周星驰 张柏芝",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1292223",
-      "vod_name": "七宗罪",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1292223.jpg",
-      "vod_remarks": "豆瓣8.8 / 1995",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7axQJ2lb/index.m3u8",
-      "vod_content": "1995 / 美国 / 剧情 悬疑 惊悚 犯罪 / 大卫·芬奇 / 摩根·弗里曼 布拉德·皮特",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1306249",
-      "vod_name": "唐伯虎点秋香",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1306249.jpg",
-      "vod_remarks": "豆瓣8.8 / 1993",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/xe7Krn8e/index.m3u8",
-      "vod_content": "1993 / 中国香港 / 喜剧 爱情 古装 / 李力持 / 周星驰 巩俐",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "27010768",
-      "vod_name": "寄生虫",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/27010768.jpg",
-      "vod_remarks": "豆瓣8.8 / 2019",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/xe73MZBe/index.m3u8",
-      "vod_content": "2019 / 韩国 / 剧情 / 奉俊昊 / 宋康昊 李善均",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "11026735",
-      "vod_name": "超能陆战队",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/11026735.jpg",
-      "vod_remarks": "豆瓣8.8 / 2014",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/rb2OmLKd/index.m3u8",
-      "vod_content": "2014 / 美国 / 喜剧 动作 科幻 动画 冒险 / 唐·霍尔 克里斯·威廉姆斯 / 斯科特·安第斯 瑞恩·波特",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1296339",
-      "vod_name": "爱在黎明破晓前",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1296339.jpg",
-      "vod_remarks": "豆瓣8.8 / 1995",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/neg6xDdw/index.m3u8",
-      "vod_content": "1995 / 美国 奥地利 瑞士 / 剧情 爱情 / 理查德·林克莱特 / 伊桑·霍克 朱莉·德尔佩",
-      "type_name": "高分电影"
-    },
-    {
-      "vod_id": "1309055",
-      "vod_name": "哈利·波特与火焰杯",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1309055.jpg",
-      "vod_remarks": "豆瓣8.8 / 2005",
+      "vod_id": "37815373",
+      "vod_name": "地球超新鲜 第二季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37815373.jpg",
+      "vod_remarks": "豆瓣7.4 / 2026",
       "vod_play_from": "tpm3u8",
-      "vod_play_url": "哈利·波特与火焰杯 2005$https://m1.taopianplay1.com:43333/c56b1bc09da3/HD/2023-03-08/1/362990ba3456/5cd49ed2fbda/playlist.m3u8",
-      "vod_content": "2005 / 英国 美国 / 悬疑 奇幻 冒险 / 迈克·内威尔 / 丹尼尔·雷德克里夫 艾玛·沃森",
-      "type_name": "高分电影"
+      "vod_play_url": "第20260627期$https://sd8.taopianplay1.com:43333/c56b1bc09da3/HD/2026-06-28/24/732239c1de2d/e4eb30ab76ad/playlist.m3u8",
+      "vod_content": "2026 / 中国大陆 / 真人秀 / 王海龙 / 孙红雷 李乃文",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
     },
     {
-      "vod_id": "1787291",
-      "vod_name": "被嫌弃的松子的一生",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1787291.jpg",
-      "vod_remarks": "豆瓣8.8 / 2006",
+      "vod_id": "38603647",
+      "vod_name": "大哥小助理",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38603647.jpg",
+      "vod_remarks": "豆瓣7.3 / 2026",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/QdJ9xGgb/index.m3u8",
-      "vod_content": "2006 / 日本 / 剧情 歌舞 / 中岛哲也 / 中谷美纪 永山瑛太",
-      "type_name": "高分电影"
+      "vod_play_url": "先导片$https://1080p.huyall.com/play/eXD55QAe/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 真人秀 / 陈歆宇 / 胡军 李乃文",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
     },
     {
-      "vod_id": "1291999",
-      "vod_name": "重庆森林",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/1291999.jpg",
-      "vod_remarks": "豆瓣8.8 / 1994",
-      "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/vbmMM9bY/index.m3u8",
-      "vod_content": "1994 / 中国香港 / 剧情 爱情 / 王家卫 / 林青霞 金城武",
-      "type_name": "高分电影"
+      "vod_id": "37814254",
+      "vod_name": "一饭封神2",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37814254.jpg",
+      "vod_remarks": "豆瓣6.9 / 2026",
+      "vod_play_from": "bfzym3u8",
+      "vod_play_url": "20260722(先导片)$https://bfeng11.com/video/yifanfengshen2026/b74330c0fee7/index.m3u8",
+      "vod_content": "2026 / 中国大陆 / 真人秀 / 谢霆锋 张勇",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
     },
     {
-      "vod_id": "2149806",
-      "vod_name": "入殓师",
-      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/2149806.jpg",
-      "vod_remarks": "豆瓣8.8 / 2008",
+      "vod_id": "37474877",
+      "vod_name": "日落时分说爱你",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37474877.jpg",
+      "vod_remarks": "豆瓣7.3 / 2025",
       "vod_play_from": "hym3u8",
-      "vod_play_url": "正片$https://1080p.huyall.com/play/7e5Vx1Ka/index.m3u8",
-      "vod_content": "2008 / 日本 / 剧情 / 泷田洋二郎 / 本木雅弘 广末凉子",
-      "type_name": "高分电影"
+      "vod_play_url": "先导片$https://1080p.huyall.com/play/epY98z6a/index.m3u8",
+      "vod_content": "2025 / 中国大陆 / 爱情 真人秀 / 蒋凌霜 / 罗飞 刘玫",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "37395639",
+      "vod_name": "跳进地理书的旅行 第四季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37395639.jpg",
+      "vod_remarks": "豆瓣8.2 / 2025",
+      "vod_play_from": "tpm3u8",
+      "vod_play_url": "第20251114期$https://sd8.taopianplay1.com:43333/c56b1bc09da3/HD/2025-11-23/24/ba76a9abf149/d57cf5d7344b/playlist.m3u8",
+      "vod_content": "2025 / 中国大陆 / 真人秀 / 章懿珂 / 郭文韬 齐思钧",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "37522623",
+      "vod_name": "也好吃",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37522623.jpg",
+      "vod_remarks": "豆瓣8.7 / 2026",
+      "vod_play_from": "高分片单",
+      "vod_play_url": "豆瓣8.7$",
+      "vod_content": "2026 / 中国台湾 / 脱口秀 / 马世芳",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "38481989",
+      "vod_name": "钢铁女人团3",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38481989.jpg",
+      "vod_remarks": "豆瓣9.4 / 2026",
+      "vod_play_from": "dytt",
+      "vod_play_url": "第01集$https://vip.dytt-kan.com/share/2034597bbb4d4194e5ccb8a22d46fab2",
+      "vod_content": "2026 / 韩国 / 运动 真人秀 / 琴赛璐 薛仁雅",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "37662385",
+      "vod_name": "魔鬼的计谋：死亡重启",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37662385.jpg",
+      "vod_remarks": "豆瓣8.6 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第14期完结$https://1080p.huyall.com/play/bYEVZLMb/index.m3u8",
+      "vod_content": "2026 / 韩国 / 真人秀 / 郑中渊 / 张东民 洪榛浩",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "39061738",
+      "vod_name": "恋爱陷阱大实验",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/39061738.jpg",
+      "vod_remarks": "豆瓣8.0 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第5集完结$https://1080p.huyall.com/play/dJ6EBEgd/index.m3u8",
+      "vod_content": "2026 / 日本 / 真人秀 / 藤井健太郎 / 川岛明 屋敷裕政",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "37926820",
+      "vod_name": "思想验证区域 第二季",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/37926820.jpg",
+      "vod_remarks": "豆瓣8.2 / 2026",
+      "vod_play_from": "bfzym3u8",
+      "vod_play_url": "特别篇$https://v.fengbao14.com/video/sixiangyanzhengquyudierji/c9ad83c4b328/index.m3u8",
+      "vod_content": "2026 / 韩国 / 冒险 真人秀 / 权成敏 / 郑在浩",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "38674674",
+      "vod_name": "只是异性朋友",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38674674.jpg",
+      "vod_remarks": "豆瓣8.3 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1期$https://1080p.huyall.com/play/dR68vWzd/index.m3u8",
+      "vod_content": "2026 / 韩国 / 真人秀 / 罗暎锡 / 李瑞镇 韩志旼",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "39025328",
+      "vod_name": "卧底厨神：来自远方的朋友",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/39025328.jpg",
+      "vod_remarks": "豆瓣8.5 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第4期完结$https://1080p.huyall.com/play/eXDYnPVe/index.m3u8",
+      "vod_content": "2026 / 韩国 / 真人秀 / 金喜泰 郑智善",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "36722426",
+      "vod_name": "恋爱兄妹2",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/36722426.jpg",
+      "vod_remarks": "豆瓣7.6 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1期$https://1080p.huyall.com/play/bo2AkMja/index.m3u8",
+      "vod_content": "2026 / 韩国 / 爱情 真人秀 / 李真姝 / 韩惠珍 Code Kunst",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "38365862",
+      "vod_name": "大逃脱：都市怪谈",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38365862.jpg",
+      "vod_remarks": "豆瓣7.7 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1期$https://1080p.huyall.com/play/dR68AZRd/index.m3u8",
+      "vod_content": "2026 / 韩国 / 真人秀 / 李祐亨 / 金钟民 金东炫",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "39025316",
+      "vod_name": "交换生活的我们",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/39025316.jpg",
+      "vod_remarks": "豆瓣8.1 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第1期$https://1080p.huyall.com/play/erkg282a/index.m3u8",
+      "vod_content": "2026 / 韩国 / 纪录片 真人秀",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
+    },
+    {
+      "vod_id": "38461158",
+      "vod_name": "宇宙年糕店",
+      "vod_pic": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/posters/38461158.jpg",
+      "vod_remarks": "豆瓣7.7 / 2026",
+      "vod_play_from": "hym3u8",
+      "vod_play_url": "第12期完结$https://1080p.huyall.com/play/aM8E9PRe/index.m3u8",
+      "vod_content": "2026 / 韩国 / 真人秀 / 罗暎锡 金艺瑟 / 李恩智 金美贤",
+      "type_name": "🎭 热门综艺",
+      "class_id": "show"
     }
   ]
 }

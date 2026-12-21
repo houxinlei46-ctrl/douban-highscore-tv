@@ -1,30 +1,44 @@
-// 豆瓣高分电影 QuickJS Spider for FongMi TV
+// 豆瓣多榜单片单 QuickJS Spider for FongMi TV
 import {Spider} from "catvod";
 
 const DATA_URL = "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/data.json";
 
-export default class DoubanHighscore extends Spider {
-  init() {
-    // no-op
-  }
+const CATS = [
+  {id: "classic", name: "🏆 经典高分"},
+  {id: "new", name: "🔥 院线新片"},
+  {id: "weekly", name: "⭐ 一周口碑"},
+  {id: "tv", name: "📺 高分剧集"},
+  {id: "show", name: "🎭 热门综艺"},
+];
+
+export default class DoubanMenu extends Spider {
+  init() {}
 
   async getData() {
     const data = await this.net.json(DATA_URL);
     return (data && data.list) ? data.list : [];
   }
 
-  async homeContent(filter) {
-    return { class: [{ type_id: "movie", type_name: "高分电影" }] };
+  homeContent(filter) {
+    const classes = CATS.map(c => ({type_id: c.id, type_name: c.name}));
+    return {class: classes};
   }
 
   async homeVideoContent() {
-    const list = await this.getData();
-    return { list };
+    const all = await this.getData();
+    const list = all.filter(v => v.class_id === "classic");
+    return {list};
   }
 
   async categoryContent(tid, pg, filter, extend) {
-    const list = await this.getData();
-    return { list, pagecount: 1 };
+    const all = await this.getData();
+    let list;
+    if (tid === "all") {
+      list = all;
+    } else {
+      list = all.filter(v => v.class_id === tid);
+    }
+    return {list, pagecount: 1};
   }
 
   async searchContent(key, quick, pg = "1") {
@@ -33,7 +47,7 @@ export default class DoubanHighscore extends Spider {
     k = String(k || "");
     const all = await this.getData();
     const list = all.filter(v => String(v.vod_name || "").includes(k));
-    return { list, pagecount: 1 };
+    return {list, pagecount: 1};
   }
 
   async detailContent(ids) {
@@ -46,15 +60,15 @@ export default class DoubanHighscore extends Spider {
       if (found) {
         list.push(found);
       } else {
-        list.push({ vod_id: id, vod_name: "", vod_play_from: "", vod_play_url: "" });
+        list.push({vod_id: id, vod_name: "", vod_play_from: "", vod_play_url: ""});
       }
     }
-    return { list };
+    return {list};
   }
 
   async playerContent(flag, id, vipFlags) {
     let url = id;
     if (Array.isArray(id)) url = id[0];
-    return { parse: 0, url: String(url), format: "application/x-mpegURL" };
+    return {parse: 0, url: String(url), format: "application/x-mpegURL"};
   }
 }
