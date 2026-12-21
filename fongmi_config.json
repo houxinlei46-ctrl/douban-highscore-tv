@@ -6,13 +6,12 @@
     {
       "key": "douban_highscore",
       "name": "🌟豆瓣高分电影",
-      "type": 1,
-      "api": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/data.json",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/spider.js",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "indexs": 1,
-      "changeable": 1
+      "changeable": 1,
+      "indexs": 1
     },
     {
       "key": "热播",
