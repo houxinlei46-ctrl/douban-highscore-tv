@@ -7,7 +7,7 @@
       "key": "douban_highscore",
       "name": "🌟豆瓣片单",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/spider2.js",
+      "api": "https://cdn.jsdelivr.net/gh/houxinlei46-ctrl/douban-highscore-tv@main/menu.js",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
